@@ -1,1 +1,1 @@
-custom footer
+last modified by christine.ecker@kgu.de
